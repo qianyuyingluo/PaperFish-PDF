@@ -1,0 +1,27 @@
+\documentclass{article}
+\usepackage{amsmath,amssymb}
+\begin{document}
+\section*{Optical vortex modes}
+A ring of light can carry several angular harmonics. We sample the complex field around one circle and ask how much of its power belongs to a single mode.
+
+\subsection*{Recovering the amplitudes}
+Let $\phi$ be the angle around the ring. The field in this example contains two harmonics with different amplitudes.
+\[
+  u(\phi)=3e^{2i\phi}+e^{-i\phi}
+\]
+Projecting the field onto a harmonic of integer order $\ell$ isolates its coefficient. All other terms integrate to zero over a full turn.
+\[
+  c_{\ell}=\frac{1}{2\pi}\int_{0}^{2\pi}u(\phi)e^{-i\ell\phi}\,d\phi
+\]
+Only $c_{2}$ and $c_{-1}$ are nonzero. The fraction of power in each mode is the squared magnitude of its coefficient divided by the total.
+\[
+  p_{\ell}=\frac{|c_{\ell}|^2}{\displaystyle\sum_{m=-\infty}^{\infty}|c_m|^2}
+\]
+
+\subsection*{Power in the second harmonic}
+Substituting the two amplitudes gives the share of power in the mode of order two.
+\[
+  p_{2}=\frac{3^2}{3^2+1^2}=\frac{9}{10}=0.90
+\]
+The other mode carries the remaining power. The two fractions sum to unity, which gives a direct check on the normalization.
+\end{document}

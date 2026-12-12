@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 210" width="1120" height="210" role="img" aria-labelledby="title">
+<title id="title">PaperFish PDF — PDF tools for your browser and Windows</title>
+<defs><linearGradient id="sea" x1="0" x2="1" y1="0" y2=".5"><stop stop-color="#effbf8"/><stop offset="1" stop-color="#c2f5e9"/></linearGradient>
+<pattern id="dots" patternUnits="userSpaceOnUse" width="22" height="22"><circle r="1.15" cx="3" cy="3" fill="#188a78" opacity=".18"/></pattern></defs>
+<rect width="1120" height="210" rx="22" fill="url(#sea)"/><rect x="590" width="530" height="210" rx="22" fill="url(#dots)"/>
+<g transform="translate(37 47) scale(1.87)"><path d="M1 21 23 3 45 8 29 35Z" fill="#08a795"/><path d="m1 21 27-7 1 21Z" fill="#08756e"/><path d="M28 14 45 8 11 39Z" fill="#30d2b4"/><path d="m32 27 13-7-4 14Z" fill="#08756e"/><circle cx="15" cy="20" r="2.3" fill="white"/>
+</g>
+<g font-family="Segoe UI, Helvetica, Arial, sans-serif"><text x="132" y="106" font-size="64" font-weight="800" letter-spacing="-2.5" fill="#133638">PaperFish <tspan fill="#007e6e">PDF</tspan></text>
+<text x="49" y="158" font-size="25" fill="#34595b">PDF tools for your browser and Windows</text></g>
+<g transform="translate(646 1) scale(.88)">
+<defs>
+ <linearGradient id="mint" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#8becd8"/><stop offset="1" stop-color="#31b8aa"/></linearGradient>
+ <linearGradient id="white" x1="0" y1="0" x2=".9" y2="1"><stop stop-color="white"/><stop offset="1" stop-color="#f8fffe"/></linearGradient>
+ <linearGradient id="red" x1="0" y1="0" x2=".9" y2="1"><stop stop-color="#ff8861"/><stop offset="1" stop-color="#fa493c"/></linearGradient>
+ <linearGradient id="plane" x1="0" y1="0" x2="1" y2=".8"><stop stop-color="#32d8bd"/><stop offset="1" stop-color="#009783"/></linearGradient>
+ <filter id="shadow" x="-80%" y="-80%" width="260%" height="280%"><feDropShadow dx="1" dy="12" stdDeviation="10" flood-color="#178678" flood-opacity=".19"/></filter>
+ <filter id="sm" x="-50%" y="-50%" width="200%" height="220%"><feDropShadow dx="1" dy="4" stdDeviation="3.5" flood-color="#10685c" flood-opacity=".16"/></filter>
+ <path id="spark" d="M0 -12 Q1 -2 11 0 Q1 1 0 12 Q-1 1 -11 0 Q-1 -2 0 -12"/>
+</defs>
+<path d="M5 167C50 163 88 131 68 114C42 91 29 163 107 177S279 124 363 90" fill="none" stroke="#55bbae" stroke-dasharray="5 6" stroke-linecap="round" stroke-width="1.8"/>
+<ellipse cx="236" cy="204" rx="127" ry="13" fill="#67d7bd" opacity=".16"/>
+<g transform="translate(173 36) rotate(13 62 82)" filter="url(#shadow)">
+<rect y="2" width="128" height="162" rx="12" fill="#138978"/>
+<rect width="128" height="160" rx="12" fill="url(#plane)"/>
+</g>
+<g transform="translate(139 38) rotate(-17 65 81)" filter="url(#sm)">
+<rect y="3" width="130" height="160" rx="12" fill="#5bc8b7"/>
+<rect width="130" height="160" rx="12" fill="url(#mint)" stroke="#9ef4e3"/>
+</g>
+<g transform="translate(156 24) rotate(-5 69 87)">
+<path d="M13 3H96L138 45V163Q138 177 124 177H13Q0 177 0 163V16Q0 3 13 3Z" fill="#ccebe5"/>
+<path d="M13 0H96L138 42V160Q138 174 124 174H13Q0 174 0 160V13Q0 0 13 0Z" fill="url(#white)" filter="url(#sm)"/>
+<path d="M96 0L138 42H107Q96 42 96 31Z" fill="#baeee3" filter="url(#sm)"/>
+<g fill="#cce6e3"><rect x="21" y="86" width="97" height="7" rx="3.5"/><rect x="21" y="104" width="97" height="7" rx="3.5"/><rect x="21" y="122" width="70" height="7" rx="3.5"/></g>
+<g filter="url(#sm)"><rect x="-13" y="31" width="92" height="42" rx="9" fill="#e54436"/><rect x="-13" y="28" width="92" height="42" rx="9" fill="url(#red)"/>
+<text x="33" y="58" font-family="Arial" font-weight="900" font-size="25" text-anchor="middle" fill="white">PDF</text></g>
+</g>
+<path d="M276 156 C329 189 395 158 376 139C359 121 335 164 366 180Q404 201 490 151" fill="none" stroke="#68c8ba" stroke-width="1.8" stroke-dasharray="5 6" stroke-linecap="round"/>
+<g transform="translate(319 27) rotate(7 60 50)" filter="url(#sm)">
+ <path d="M4 52L122 0L82 101L53 76L31 90L33 65Z" fill="#087f75"/>
+ <path d="M4 52L122 0L33 65Z" fill="#56dbc1"/>
+ <path d="M31 90L42 68L122 0L33 65Z" fill="#007463"/>
+ <path d="M42 68L122 0L82 101Z" fill="url(#plane)"/>
+ <path d="M31 90L42 68L53 76Z" fill="#1aac94"/>
+</g>
+<use href="#spark" x="96" y="65" fill="#ffbe52"/><use href="#spark" transform="translate(318 38) scale(.65)" fill="#14bfa4"/><use href="#spark" transform="translate(429 138) scale(.85)" fill="#ffb44b"/><use href="#spark" transform="translate(106 199) scale(.6)" fill="#41c2aa"/>
+<g fill="#79d7c3"><circle cx="456" cy="97" r="4"/><circle cx="62" cy="88" r="3"/><circle cx="333" cy="202" r="3"/></g>
+
+</g></svg>

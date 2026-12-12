@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PaperFish PDF · Local PDF tools</title>
+<link rel="icon" href="./logo.svg"><link rel="stylesheet" href="./style.css">
+<link rel="stylesheet" href="./editor.css">
+<script defer src="./lucide.min.js"></script><script defer src="./errors-en.js"></script><script defer src="./locale.js"></script>
+<script defer src="./editor.js"></script>
+<!-- Browser tools --><script defer src="./main.js"></script>
+</head>
+<body>
+<header><div class="wrap bar">
+<a class="brand" href="#home"><img src="./logo.svg" alt=""><span data-zh="纸鱼">PaperFish</span> <b>PDF</b></a>
+<nav>
+<a href="#home"><i data-lucide="layout-grid"></i><span data-zh="工具箱">Tools</span></a>
+<a href="#favorites"><i data-lucide="star"></i><span data-zh="我的收藏">Favorites</span></a>
+<a href="#recent"><i data-lucide="history"></i><span data-zh="最近使用">Recent</span></a>
+</nav>
+<div class="local"><i data-lucide="shield-check"></i><span data-zh="本地运行">Runs locally</span></div>
+<label class="language"><i data-lucide="globe-2"></i><select id="language" aria-label="Interface language" data-zh-label="界面语言"><option value="en">English</option><option value="zh">简体中文</option></select><i data-lucide="chevron-down"></i></label>
+<button class="help" id="help" aria-label="Help" data-zh-label="使用帮助"><i data-lucide="circle-help"></i><span data-zh="使用帮助">Help</span></button>
+</div></header>
+<main class="wrap">
+<section id="home">
+<div class="hero">
+<div class="intro"><h1 data-zh="PDF 工具箱">Your PDF toolbox</h1>
+<p data-zh="轻松处理文档，所有文件仅在本机处理。">Edit, convert, and organize PDFs on your computer.</p>
+<label class="search"><i data-lucide="search"></i><input type="search" id="search" placeholder="Search tools, e.g. PDF to Word" autocomplete="off"><kbd>/</kbd></label></div>
+<img class="art" src="./art.svg" alt="">
+</div>
+<div class="filters"><div id="cats"></div><div class="views">
+<button aria-label="Grid view" data-zh-label="网格视图" data-view="grid"><i data-lucide="grid-2x2"></i></button>
+<button aria-label="List view" data-zh-label="列表视图" data-view="list"><i data-lucide="list"></i></button>
+</div></div>
+<div id="cards"></div>
+</section>
+<section id="task" hidden></section>
+</main>
+<footer class="wrap"><span data-zh="纸鱼 PDF">PaperFish PDF</span><span data-zh="本地处理 · 不保存文件记录">Local processing · No file history</span></footer>
+<dialog id="dialog"><button aria-label="Close" data-zh-label="关闭" id="close"><i data-lucide="x"></i></button>
+<h2 data-zh="使用帮助">Using PaperFish</h2>
+<h3 data-zh="怎样处理文件？">How do I get started?</h3>
+<p data-zh="选择工具，将文件拖入工作区，确认设置后开始处理。浏览器会下载结果，原文件保持不变。">Choose a tool, drop in your files, and review the settings. Your browser downloads the result as a separate file and keeps the original intact.</p>
+<!-- Desktop help -->
+<h3 data-zh="怎样调整图片和文字？">How do I move images or change text?</h3>
+<p data-zh="打开「编辑 PDF」，拖动图片或边框上的圆点可移动和缩放。双击文字修改，右侧可设置字号与图片大小。扫描页和部分复杂原文可能无法单独选择。">Open Edit PDF and drag an image to move it. Drag a handle to resize it. Double-click text to type and use the side panel to adjust its style. You can reopen edits in PaperFish. Scans and some complex layouts may have no selectable objects.</p>
+<h3 data-zh="有公式的论文怎么转？">Can I edit equations after conversion?</h3>
+<p data-zh="选择「PDF 转 Word」的论文模式或「PDF 转 Excel」，可同时下载两份文档。Word 按单栏重排，Excel 保留原式截图和可编辑的 LaTeX。重要公式请对照原文复核。">Choose PDF to Word in research mode or PDF to Excel. You can export both formats together. Word reflows text into a single column with editable equations. Excel includes LaTeX and an image of each expression. Check important formulas against the original.</p>
+<h3 data-zh="怎样从 LaTeX 生成 PDF？">How do I turn LaTeX into a PDF?</h3>
+<p data-zh="打开「LaTeX 转 Word 或 PDF」，选择 UTF-8 源文件、粘贴源码或加载示例，选择 Word + PDF 可同时保留可编辑公式和排版后的 PDF。本机 Microsoft Word 负责生成 PDF，特殊宏包和排版请核对。">Open LaTeX to Word or PDF. Load the example, paste LaTeX or choose a UTF-8 file. Select Word + PDF to keep an editable copy. PDF output uses Microsoft Word on this computer. Check custom commands and layout before sharing.</p>
+<h3 data-zh="网页有仿真图怎么办？">Will HTML charts appear in my PDF?</h3>
+<p data-zh="「HTML 转 PDF」会用浏览器离线运行内嵌脚本并等待绘图。请使用可信的独立 HTML。若图表需要较长时间才能显示，可增加等待秒数。PDF 保留静态画面，外链及其他本机文件不会加载。">HTML to PDF runs embedded scripts offline. Choose a trusted, self-contained HTML file. Allow extra time for slow charts. The PDF captures a still frame. External resources and neighboring files are blocked.</p>
+<h3 data-zh="文件和隐私">Where do my files go?</h3>
+<p data-zh="服务仅监听本机地址。文件在本机处理。浏览器保存语言、收藏、视图和最近使用的工具。Office 转换请仅使用可信文件。请保留原件，签名、表单等内容在处理后可能失效。">PaperFish runs on this device. Your browser remembers language, favorites, layout, and recent tools. Only open trusted Office files. Keep a copy of your originals, especially signed documents and forms.</p>
+<h3 data-zh="如何再次打开？">How do I reopen PaperFish?</h3>
+<p data-zh="关闭所有标签页约 20 分钟后服务自动退出。双击「启动纸鱼 PDF.cmd」即可重新打开。">The local service stops after about 20 minutes without an open tab. Double-click Start PaperFish PDF.cmd to launch it again.</p>
+<!-- End desktop help -->
+<button id="clear" class="minor" data-zh="清除最近使用">Clear recent tools</button>
+</dialog>
+<div id="toast" role="status" hidden></div>
+</body></html>

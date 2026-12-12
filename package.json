@@ -1,0 +1,15 @@
+{
+  "name": "paperfish-pdf",
+  "private": true,
+  "description": "Static browser build and UI tests for PaperFish PDF",
+  "scripts": {
+    "build": "node scripts/build-pages.cjs",
+    "test:pages": "node tests/pages.cjs"
+  },
+  "devDependencies": {
+    "fflate": "0.8.2",
+    "pdf-lib": "1.17.1",
+    "pdfjs-dist": "6.5.438",
+    "playwright-core": "1.66.0"
+  }
+}
